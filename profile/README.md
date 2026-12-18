@@ -13,11 +13,11 @@
 
 | Werkzeug | Wofür |
 | --- | --- |
-| [Zeiteisen](https://github.com/ohmtools/zeiteisen) | Stundenplan-Manager: Gruppenkombinationen für den eigenen Stundenplan ausprobieren. Läuft komplett im Browser, es wird nichts gesendet. |
-| [Lernhelfer](https://github.com/ohmtools/claude-plugins) | Plugin für Claude.ai: erklärt, übt mit Übungsblättern, korrigiert Lösungen und macht aus Skripten interaktive Webseiten, mit den eigenen Unterlagen. Die Vorlage für die Skripte ist [lernhelfer-skript](https://github.com/ohmtools/lernhelfer-skript). |
-| [Faltungs-Animator](https://github.com/ohmtools/faltung) | Animiert die Faltung zweier Funktionen, mit freier Formeleingabe. Läuft im Browser, auch offline. |
-| [Bandkante](https://github.com/ohmtools/bandkante) | Interaktive Simulationen zu Halbleitern für Elektronik 1: Kristall, pn-Übergang, Bipolartransistor und MOSFET, mit Teilchen, Bändern und Kennlinien. Läuft im Browser, auch offline. |
-| [Quartus-Installer](https://github.com/ohmtools/quartus-installer) | Hilft beim Installieren der Quartus-Software. |
+| [Zeiteisen](https://github.com/ohmtools/zeiteisen) | Stundenpläne und Gruppenkombinationen ausprobieren |
+| [claude-plugins](https://github.com/ohmtools/claude-plugins) | Plugins für Claude.ai, die bei Hochschule und Ausbildung helfen |
+| [Faltungs-Animator](https://github.com/ohmtools/faltung) | Faltung zweier Funktionen als Animation |
+| [Bandkante](https://github.com/ohmtools/bandkante) | Interaktive Halbleiter-Simulationen für Elektronik 1 |
+| [Quartus-Installer](https://github.com/ohmtools/quartus-installer) | Hilfe beim Installieren von Quartus |
 
 > Die Projekte sind größtenteils mit KI entstanden: Code, Konfiguration und
 > Dokumentation mit [Claude Code](https://claude.com/claude-code).
