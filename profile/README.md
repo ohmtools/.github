@@ -14,10 +14,10 @@
 | Werkzeug | Wofür |
 | --- | --- |
 | [Zeiteisen](https://github.com/ohmtools/zeiteisen) | Stundenpläne und Gruppenkombinationen ausprobieren |
-| [claude-plugins](https://github.com/ohmtools/claude-plugins) | Plugins für Claude.ai, die bei Hochschule und Ausbildung helfen |
+| [Claude Plugins](https://github.com/ohmtools/claude-plugins) | Plugins für Claude.ai, die bei Hochschule und Ausbildung helfen |
 | [Faltung](https://github.com/ohmtools/faltung) | Faltung zweier Funktionen als Animation |
 | [Bandkante](https://github.com/ohmtools/bandkante) | Interaktive Halbleiter-Simulationen |
-| [Quartus-Installer](https://github.com/ohmtools/quartus-installer) | Hilfe beim Installieren von Quartus |
+| [Quartus Installer](https://github.com/ohmtools/quartus-installer) | Hilfe beim Installieren von Quartus |
 
 > Die Projekte sind größtenteils mit KI entstanden: Code, Konfiguration und
 > Dokumentation mit [Claude Code](https://claude.com/claude-code).
