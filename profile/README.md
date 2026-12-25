@@ -15,7 +15,7 @@
 | --- | --- |
 | [Zeiteisen](https://github.com/ohmtools/zeiteisen) | Stundenpläne und Gruppenkombinationen ausprobieren |
 | [claude-plugins](https://github.com/ohmtools/claude-plugins) | Plugins für Claude.ai, die bei Hochschule und Ausbildung helfen |
-| [Faltungs-Animator](https://github.com/ohmtools/faltung) | Faltung zweier Funktionen als Animation |
+| [Faltung](https://github.com/ohmtools/faltung) | Faltung zweier Funktionen als Animation |
 | [Bandkante](https://github.com/ohmtools/bandkante) | Interaktive Halbleiter-Simulationen |
 | [Quartus-Installer](https://github.com/ohmtools/quartus-installer) | Hilfe beim Installieren von Quartus |
 
